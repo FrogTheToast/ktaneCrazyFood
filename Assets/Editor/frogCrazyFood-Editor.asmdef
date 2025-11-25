@@ -1,0 +1,10 @@
+{
+  "name": "frogCrazyFood-Editor",
+  "references": [
+    "frogCrazyFood"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}

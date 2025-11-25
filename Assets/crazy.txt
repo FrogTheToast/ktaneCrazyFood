@@ -1,0 +1,45 @@
+0123Allspice|32Amaranth|33Artichoke|22Acai
+0232Banana|22Barley|22Basil|23Bay Leaves|23Bok Choi|12Chai
+0348Seitan Pot Pie|34Marbled Rye
+0454Bedhi'd Blacked\nEyed Peas|34Bing Cherries
+0542Chioggia Beets|32(hold the\nmeats)|32Gooseberries
+0623Cayenne|22Chestnut|21Chia|32Coconut|23Custard
+0732Dahlia|12Dates|22Saffron|43Dijon Mustard
+0822Durian|22Curry|12Kale|32Cassava
+0912Clove|22Eggplant|11Flax|33Demitasse|22Kava
+1022Garlic|22Kumquat|22Lychee|32Oca Root
+1143Jalapenos|33Garbonzos|23Starfruit|23Snakefruit
+1232Lavender|12Lime|32Karela|32Kohlrabi
+1332Juniper|12Jak|32Wakame|32Wasabi
+1432Papaya|32Papalo|32Marigold|22Mango
+1542Oregano|22Sake|22Lemon|32Luo Han Guo
+1622Kiwi|23Catnip|56Carolina Reaper|33Egusi|33Icaco|56Eastern\nRed Cedar
+1722Poppies|42Asparagus|44Queen Anne's\nCarrots
+1822Brocolli|12Gac|11Flan|11Eggs|22Lettuce
+.
+1933Collard Greens|33Butter Beans|32Vanilla|43Pomegranate|33Pineapple|43Sarsaparilla
+2032Rambutan|32Dragonfruit|42Tapioca|42Atemoya|42Akebia|11Rose|22Mocha
+2186Amanita\nMuscaria|12Chive|33Potatoes|44Watercress\nSprouts|22Quinoa|32Tomatoes
+2222Parsley|12Sage|42Rosemary|12Maize
+.
+2343Watermelon|42Marijuana|22Rhubarb
+2433Tamarind|33Tarragon|22Turnip|23Swiss Chard
+2532Blueberry|32Caraway|22Fennel|22Cacao|43Boysenberry|21Cumin|33Cantaloupe
+2633Celery|33Sesame|12Yam|22Anise|33Zinnia|23Kolas|33Granolas|33Marconas|43Gardenias
+2722Lentil|22Cabbage|76Vital Wheat\nGluten Wiener
+2854Ghost Pepper\nMuenster|54Gewürztraminer
+.
+2922Apple|12Fig|12Pear|12Peach|12Pine|22Hazel|22Walnut|12Beech
+3012Spelt|22Millet|12Teff|22Taro|22Shallot|22Ginger|22Maca|22Farro
+3122Yarrow|43Kalendula|22Kombu|33Chlorella|33Cilantro|22Pecan|22Citron|43Portobella
+3222Pumpkin|22Radish|22Onion|12Rice|22Gingko|22Olive|22Maple|12Ice
+3312Thyme|32Strawberry|32Pacaya|22Cattail|22Sherry
+3432Mulberry|12Plum|33Mimosa|75Argyreia\nNervosa
+3533Cucumbers|23Maypops|23Shamrocks|21Pita|23Hemlocks
+3622Bourbon|32Apricot|22Sour|22Truffle|44Samphire\nFlower
+.
+3712Squash|32Zucchini|42Macaroni|33Porcini|43Vermicelli
+3842Avocado|42Pistachio|32Cinnamon|44Royal Jelly
+3933Persimmons|23Hemp Hearts|33Green Goddess|86Celastrus\nPaniculatus
+4034Kombucha|34Oranges
+.
