@@ -652,4 +652,66 @@ public class CrazyFood : MonoBehaviour {
                 }
             }
         };
+
+    // Twitch Plays handling by BCMGF1137/19#5398
+#pragma warning disable 414
+    private readonly string TwitchHelpMessage = @"!{0} start // !{0} begin [Starts the module.]
+!{0} input ### [Inputs digits (0-9) when the module has started. YOU ONLY GET UP TO THREE DIGITS PER COMMAND!]";
+#pragma warning restore 414
+    IEnumerator ProcessTwitchCommand(string command)
+    {
+        yield return null;
+        command = command.ToLowerInvariant();
+        string[] parameters = command.Split(' ');
+
+        if (command == "start" || command == "begin") // Start the module.
+        {
+            if (moduleActive) // No need to start if it's not already active.
+            {
+                yield return "sendtochaterror The module has already been started!";
+            }
+            else
+            {
+                moduleSelect.OnDefocus();
+                moduleSelect.OnFocus(); // Reveal the ocean first.
+                yield return new WaitForSeconds(1f);
+                StartButton.OnInteract();
+            }
+        }
+        else if (command == "input")
+        {
+            yield return "sendtochaterror There are no specified digits! Please specify at least one digit.";
+        }
+        else if (parameters.Length == 2 && parameters[0] == "input") // Input the number
+        {
+            string input = parameters[1];
+
+            // Handle invalid inputs
+            if (!moduleActive || answer == null)
+            {
+                yield return "sendtochaterror The module needs to be started before digits can be inputted!";
+                moduleSelect.OnDefocus();
+            }
+            else if (input.Length > 3) // Is the input more than 3 characters?
+            {
+                yield return "sendtochaterror Too many numbers inputted! Please only input at most three digits per command.";
+            }
+            else if (input.Any(x => !"0123456789".Contains(x))) // Are there any illegal characters?
+            {
+                char c = input.First(x => !"0123456789".Contains(x));
+                yield return "sendtochaterror The character " + c + " is not a digit!";
+            }
+            else // Input is clear. Parse all integers.
+            {
+                int[] numbers = input.Select(x => "0123456789".IndexOf(x)).ToArray();
+                
+                foreach (int x in numbers)
+                {
+                    numInp[x].OnInteract();
+                    yield return new WaitForSeconds(0.1f);
+                }
+            }
+        }
+        else yield return "sendtochaterror That command doesn't exist!";
+    }
 }
